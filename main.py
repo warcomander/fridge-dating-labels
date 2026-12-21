@@ -10,7 +10,8 @@ is a worse guess, and "do not ask" is a man who has looked at his
 own cooking and chosen silence. The escalation is the character arc,
 and "all from March" is the fridge quietly dating the evidence,
 because a fridge always knows how long things have really been in
-there. One sentence, 114 characters, deterministic.
+there. One sentence, 113 characters, deterministic, and the fridge
+signs it without a flicker of doubt.
 """
 
 import os
