@@ -1,16 +1,17 @@
 """Your Fridge Writes Your Dating Profile — one line, written by the fridge.
 
-The fridge vouches for its owner from what is inside it: kale bought for a
-future, pickles eaten at 2 a.m. for a past, and batteries kept in the cheese
-drawer for neither — so the reader is invited to be his present.
+The fridge is his longest relationship and says so: kale bought to impress
+it, cheese eaten at 2 a.m. to forget it, and his ex's oat milk kept inside
+it so neither of them moves on. Earnest profile voice, specific contents,
+one breath.
 """
 
 import os
 
 ENTRY = (
-    "I'm his fridge: he buys kale like a man with a future, eats pickles "
-    "at 2 a.m. like a man with a past, and keeps batteries in my cheese "
-    "drawer like a man with neither — be his present."
+    "I'm his fridge and his longest relationship: he buys kale to impress "
+    "me, eats cheese at 2 a.m. to forget me, and keeps his ex's oat milk "
+    "so neither of us moves on."
 )
 
 
