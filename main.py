@@ -1,45 +1,37 @@
-"""Your Fridge Writes Your Dating Profile.
+"""Your Fridge Writes Your Dating Profile — one line, written by the fridge.
 
-Writes the fridge's one-line dating profile to /output/entry.txt.
-
-The joke is a green flag that indicts itself. Labelling leftovers is
-the behaviour of a functioning adult, and the fridge — earnest,
-helpful, writing the profile in good faith — reports it as one.
-Then the labels testify: "probably soup" is a guess, "maybe chicken"
-is a worse guess, and "do not ask" is a man who has looked at his
-own cooking and chosen silence. The escalation is the character arc,
-and "all from March" is the fridge quietly dating the evidence,
-because a fridge always knows how long things have really been in
-there. One sentence, 113 characters, deterministic, and the fridge
-signs it without a flicker of doubt.
+The fridge vouches for its owner from what is inside it: kale bought for a
+future, pickles eaten at 2 a.m. for a past, and batteries kept in the cheese
+drawer for neither — so the reader is invited to be his present.
 """
 
 import os
 
 ENTRY = (
-    "Green flag: he labels leftovers; red flag: 'probably soup,' "
-    "'maybe chicken,' and 'do not ask' are all from March."
+    "I'm his fridge: he buys kale like a man with a future, eats pickles "
+    "at 2 a.m. like a man with a past, and keeps batteries in my cheese "
+    "drawer like a man with neither — be his present."
 )
 
 
-def validate(text: str) -> None:
+def validate(text):
+    if not isinstance(text, str):
+        raise ValueError("entry must be text")
     if not 1 <= len(text) <= 200:
-        raise ValueError(f"entry must be 1-200 characters, got {len(text)}")
-    if "\n" in text or "\r" in text:
-        raise ValueError("entry must be a single line")
+        raise ValueError("entry must be 1 to 200 characters")
     if text != text.strip():
-        raise ValueError("entry must not have leading/trailing whitespace")
+        raise ValueError("entry must not have leading or trailing space")
     if not text.strip():
         raise ValueError("entry must not be only whitespace")
-    if any(ord(ch) < 0x20 or ord(ch) == 0x7F for ch in text):
-        raise ValueError("entry must not contain control characters")
-    text.encode("utf-8")
+    if any(ord(ch) < 32 or ord(ch) == 127 for ch in text):
+        raise ValueError("entry must be one line with no control characters")
+    return text
 
 
-def main() -> None:
+def main():
     validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as fh:
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY + "\n")
 
 

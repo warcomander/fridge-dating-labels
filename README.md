@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/warcomander/fridge-dating-labels/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/warcomander/fridge-dating-labels/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 
-The dating profile your fridge would write about you, from what is inside it: he labels leftovers — "probably soup," "maybe chicken," and "do not ask," all from March.
+The dating profile your fridge would write about you, from what is inside it: kale like a man with a future, pickles at 2 a.m. like a man with a past, batteries in the cheese drawer like a man with neither — be his present.
 
 ## Run it
 
