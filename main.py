@@ -36,6 +36,8 @@ def validate(candidate: str) -> str:
         raise ValueError("entry must not start or end with whitespace")
     if "\n" in candidate or "\r" in candidate:
         raise ValueError("entry must be a single line")
+    if any(ord(ch) < 32 for ch in candidate):
+        raise ValueError("entry must not carry control characters")
     return candidate
 
 
